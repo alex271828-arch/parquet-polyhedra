@@ -188,8 +188,8 @@ table[data-table="variants"] td:nth-child(2),table[data-table$="-forms"] td:nth-
 <div class="infinite-links">
 <a data-kind="prism" href="infinite.html#prism-3"><span>Prism</span></a>
 <a data-kind="antiprism" href="infinite.html#antiprism-3"><span>Antiprism</span></a>
-<a data-kind="end" href="infinite.html#end-3"><span>End piece</span></a>
-<a data-kind="middle" href="infinite.html#middle-3"><span>Middle piece</span></a>
+<a data-kind="end" href="infinite.html#end-3"><span>One-cut antiprism</span></a>
+<a data-kind="middle" href="infinite.html#middle-3"><span>Two-cut antiprism</span></a>
 </div></section>
 <nav class="controls" aria-label="Choose classification"><h2>Finite census</h2><div class="switch">
 <button aria-controls="byFamily" aria-pressed="true">13 families</button>
@@ -341,7 +341,7 @@ table[data-table="variants"] td:nth-child(2),table[data-table$="-forms"] td:nth-
 <p><b>Individual maps</b>All 66,948 later maps matched their census identifiers, including 2,265 also checked in the smaller families. With the early and smaller pass-B cases this covers 120,825 distinct maps.</p>
 <p><b>Symmetries</b>Independent Burnside counts reproduce all eight populated center and seat cells, all five rotunda join totals and all thirteen midpoint cut counts. Direct opening counts reproduce the two beveled families.</p>
 </div>
-<details class="more"><summary>What the completeness check covers</summary><p>The Atlas agrees with the recorded finite census. A type keeps maximal faces, incidences and corner angles. Varying lengths within that map adds no types. The four families in Infinite are separate from this count. They are regular-faced prisms and antiprisms, and the end and middle pieces obtained by cutting antiprisms parallel to their bases.</p><p>In the five largest families every parameter choice was tested for the presence of a mixed B pentagon. Direct pass-B map checks include representative cases. The audit relies on the original geometric classification and does not verify every 3D realization.</p></details>
+<details class="more"><summary>What the completeness check covers</summary><p>The Atlas agrees with the recorded finite census. A type keeps maximal faces, incidences and corner angles. Varying lengths within that map adds no types. This count excludes the four infinite families of prisms, antiprisms, one-cut antiprisms and two-cut antiprisms.</p><p>In the five largest families every parameter choice was tested for the presence of a mixed B pentagon. Direct pass-B map checks include representative cases. The audit relies on the original geometric classification and does not verify every 3D realization.</p></details>
 </section></main><script>
 const panels=[document.querySelector('#byFamily'),document.querySelector('#byPass')];
 const buttons=[...document.querySelectorAll('[aria-controls]')], expand=document.querySelector('#expand');
@@ -404,4 +404,4 @@ if(saved && Array.isArray(saved.open)){
 }
 viewerLink();
 window.addEventListener('pageshow',viewerLink);
-</script><script src="face-index.js"></script><script src="face-filters.js?v=infinite1"></script><script src="infinite-geometry.js"></script><script src="infinite-common.js"></script><script src="face-blocks.js"></script><script src="filtered-classification.js?v=infinite1"></script></body></html>
+</script><script src="face-index.js"></script><script src="face-filters.js?v=cuts1"></script><script src="infinite-geometry.js"></script><script src="infinite-common.js"></script><script src="face-blocks.js"></script><script src="filtered-classification.js?v=infinite1"></script></body></html>

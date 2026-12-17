@@ -3,7 +3,7 @@
 const InfiniteFamilies=(()=>{
   const kinds=[
     {id:'prism',name:'Prism'}, {id:'antiprism',name:'Antiprism'},
-    {id:'end',name:'End piece'}, {id:'middle',name:'Middle piece'}
+    {id:'end',name:'One-cut antiprism'}, {id:'middle',name:'Two-cut antiprism'}
   ];
   const equi=new Map();
   FaceIndex.words.forEach((w,i)=>{

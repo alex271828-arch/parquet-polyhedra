@@ -12,7 +12,7 @@
   <script defer src="face-inspector.js?v=infinite1"></script>
   <script defer src="views.js?v=infinite1"></script>
   <script defer src="face-index.js"></script>
-  <script defer src="face-filters.js?v=infinite1"></script>
+  <script defer src="face-filters.js?v=cuts1"></script>
   <script defer src="atlas-ui.js?v=infinite1"></script>
   <script defer src="infinite-geometry.js"></script>
   <script defer src="infinite-common.js"></script>
@@ -128,7 +128,8 @@
 <template id="help">
   <h3>Choose a family and a base size</h3>
   <p>Every integer <i>n</i> ≥ 3 gives one type in each family. The prism has square sides. The antiprism has triangular sides and an upper base turned by half a step, or 180°/<i>n</i>. The cube is the prism with <i>n</i> = 4. The octahedron is the antiprism with <i>n</i> = 3.</p>
-  <p>The two pieces come from a regular antiprism. The end piece keeps the lower half. The middle piece keeps the central third. Each horizontal cut crosses all 2<i>n</i> sloping edges, giving a 2<i>n</i>-gon. The chosen heights make each trapezoid a union of three equilateral triangles.</p>
+  <p>One cut parallel to the bases of a regular antiprism gives a one-cut antiprism on either side. Two such cuts enclose a two-cut antiprism. Each cut crosses all 2<i>n</i> sloping edges and gives a 2<i>n</i>-gon.</p>
+  <p>The cut heights do not affect the type. The Atlas shows the lower half for the one-cut antiprism and the central third for the two-cut antiprism. At these heights, each trapezoid splits into three equilateral triangles.</p>
   <h3>Browse the results</h3>
   <p>When every face is set to Any, the arrows change <i>n</i> by one. With any filter active, every face of the solid must belong to the list in Faces. For example, a 13-gonal prism has unlisted bases, so it appears only with all faces set to Any. The buttons show all matching values of <i>n</i> for this family. The viewer arrows step through the matches in all four families.</p>
   <p>Reset opens the triangular prism or the first match. Copy link preserves the family, <i>n</i> and filters. The finite census of 53,319,718 types is counted separately.</p>
